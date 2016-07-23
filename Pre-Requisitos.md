@@ -17,7 +17,7 @@ y al final ejecutamos el comando indicado para realizar la instalación de Erlan
 Para instalar RabbitMQ deberemos dirigirnos a la página oficial de RabbitMQ: `https://www.rabbitmq.com/install-rpm.html` descargar e instalar el paquete rpm tal cual se realizo en al instalar Erlang.  
 Una vez instalado RabbitMQ en nuestro sistema, deberemos configurarlo para habilitar la interfaz de administración desde el navegador utilizando el siguiente comando: `sudo rabbitmq-plugins enabled rabbit_management`.
 
-### Instalar pika
+#### Instalar pika
 Para instalar pika antes debemos instalar PIP desde la siguiente liga `https://bootstrap.pypa.io/get-pip.py`, lo descargamos y ejecutamos `sudo python get-pip.py`, ésto nos permitirá a través del uso del comando `pip` instalar cualquier paquete y utilizarlo dentro de nuestro código `Python`. Para los ejemplos de Health Monitoring Simulator es necesario instalar el paquete de `pika` que contiene todo lo necesario para conectarse con `RabbitMQ`, para instalarlo debemos ejecutar el siguiente comando `sudo pip install pika`.  
 
 #### Listo ahora podemos descargar y ejecutar nuestro ejemplo Health Monitoring Simulator
