@@ -1,7 +1,7 @@
 # Health Monitoring Simulator
 Tecnologías implementadas: RabbitMQ 2.0  
 Lenguaje de implementación: Python 2.7  
-Sistema operativo en el que se implemento: Fedora 23
+Sistema operativo en el que se implemento: Fedora 23 / Ubuntu 14.04
 
 ## Requisitos Previos
 ### Realizar antes de la ejecución del código  
