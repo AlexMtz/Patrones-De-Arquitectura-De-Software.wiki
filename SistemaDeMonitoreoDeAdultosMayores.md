@@ -1,4 +1,4 @@
-# Health Monitoring Simulator
+# Sistema de Monitoreo de Adultos Mayores 
 Tecnologías implementadas: RabbitMQ 2.0  
 Lenguaje de implementación: Python 2.7  
 Sistema operativo en el que se implemento: Fedora 23 / Ubuntu 14.04
